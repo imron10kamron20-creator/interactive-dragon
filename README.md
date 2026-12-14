@@ -22,12 +22,12 @@ git clone https://github.com/imron10kamron20-creator/interactive-dragon.git
 cd interactive-dragon
 ```
 
-Open `intex.html` in your browser, or use a local server such as the VS Code **Live Server** extension.
+Open `index.html` in your browser, or use a local server such as the VS Code **Live Server** extension.
 
 ## Project structure
 
 ```
-intex.html
+index.html
 main.js
 style.css
 ```
